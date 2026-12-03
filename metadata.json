@@ -1,0 +1,6 @@
+{
+  "name": "Microlaboratorio 3D Inclusivo: Impresión Molecular CH4",
+  "description": "Entorno 3D inmersivo y accesible (WCAG 2.1 AA) de impresión 3D FDM y SLA del modelo molecular de metano (CH4) para educación inclusiva y diseño táctil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
